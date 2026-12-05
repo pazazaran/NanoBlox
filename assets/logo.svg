@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10141D" />
+      <stop offset="100%" stop-color="#0B0E14" />
+    </linearGradient>
+    <linearGradient id="prismGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="48" fill="url(#bgGrad)" stroke="#242C3D" stroke-width="6" />
+  <!-- Left Pillar of Prism N -->
+  <polygon points="62,192 62,64 96,64 96,192" fill="url(#prismGrad)" />
+  <!-- Right Pillar of Prism N -->
+  <polygon points="160,192 160,64 194,64 194,192" fill="#2563EB" />
+  <!-- Speed-Cut Diagonal Facet -->
+  <polygon points="96,64 160,152 160,192 96,104" fill="url(#accentGrad)" />
+  <!-- Top Isometric Cap Highlight -->
+  <polygon points="62,64 96,64 114,48 80,48" fill="#38BDF8" opacity="0.85" />
+</svg>
